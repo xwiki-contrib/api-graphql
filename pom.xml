@@ -129,9 +129,9 @@
       <version>1.0.2</version>
     </dependency>
     <dependency>
-      <groupId>org.eclipse</groupId>
+      <groupId>org.eclipse.yasson</groupId>
       <artifactId>yasson</artifactId>
-      <version>1.0.7</version>
+      <version>3.0.5</version>
     </dependency>
   </dependencies>
 
