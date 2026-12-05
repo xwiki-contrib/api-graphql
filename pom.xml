@@ -51,7 +51,7 @@
 
   <properties>
     <smallrye-graphql.version>1.0.7</smallrye-graphql.version>
-    <jandex.maven.plugin.version>1.1.0</jandex.maven.plugin.version>
+    <jandex.maven.plugin.version>1.2.3</jandex.maven.plugin.version>
 
     <!-- The server should only be installed at farm level so it can handle the URLs. -->
     <xwiki.extension.namespaces>{root}</xwiki.extension.namespaces>
